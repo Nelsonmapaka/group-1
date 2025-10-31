@@ -1,0 +1,52 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+cadastral_app.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Data uploads and large binaries
+# Keep code and configs tracked; ignore data outputs and uploads
+data/uploads/
+# Geospatial binaries under data/
+data/**/*.shp
+data/**/*.shx
+data/**/*.dbf
+data/**/*.prj
+data/**/*.cpg
+data/**/*.qix
+data/**/*.qpj
+data/**/*.sbn
+data/**/*.sbx
+# Uploaded zips (e.g., survey plans)
+data/**/*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Swap/temp
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
