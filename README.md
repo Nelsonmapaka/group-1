@@ -35,11 +35,11 @@ Current cadastral data management in Zimbabwe suffers from:
 ## Project Scope
 
 ### Objectives
-- ✅ Design and implement a normalized relational database for cadastral data
-- ✅ Import sample cadastral data in GeoJSON/Shapefile format relevant to Zimbabwe
-- ✅ Develop a Python-based interface for database interaction
-- ✅ Implement spatial queries to support land management tasks
-- ✅ Demonstrate versioning mechanism for survey plan revisions
+-  Design and implement a normalized relational database for cadastral data
+-  Import sample cadastral data in GeoJSON/Shapefile format relevant to Zimbabwe
+-  Develop a Python-based interface for database interaction
+-  Implement spatial queries to support land management tasks
+-  Demonstrate versioning mechanism for survey plan revisions
 
 ### In Scope
 - Database schema design with ER diagram
@@ -371,29 +371,29 @@ LEFT JOIN administrative_units au ON p.administrative_unit_id = au.unit_id;
 The application provides an intuitive web interface for cadastral data management:
 
 #### **Dashboard Features**
-- 📊 **Summary Statistics**: Total parcels, owners, and land area
-- 🗺️ **Interactive Maps**: View parcels with Folium mapping
-- 🔍 **Search Functions**: Find parcels by owner, location, or parcel number
-- 📈 **Reports**: Generate ownership and land use reports
-- 📝 **Data Entry**: Add new parcels, owners, and survey plans
+-  **Summary Statistics**: Total parcels, owners, and land area
+-  **Interactive Maps**: View parcels with Folium mapping
+-  **Search Functions**: Find parcels by owner, location, or parcel number
+-  **Reports**: Generate ownership and land use reports
+-  **Data Entry**: Add new parcels, owners, and survey plans
 
 #### **Main Application Sections**
 
-1. **🏠 Home Dashboard**
+1. ** Home Dashboard**
    - Overview statistics and recent activity
    - Quick access to common functions
 
-2. **🗺️ Map Viewer**
+2. ** Map Viewer**
    - Interactive map showing all parcels
    - Filter by administrative unit or land use type
    - Click parcels for detailed information
 
-3. **🔍 Search & Query**
+3. ** Search & Query**
    - Owner search with autocomplete
    - Advanced spatial queries
    - Parcel number lookup
 
-4. **📊 Reports**
+4. ** Reports**
    - Ownership reports by area
    - Land use distribution charts
    - Survey plan status tracking
@@ -509,7 +509,7 @@ This project is developed for educational and research purposes in support of Zi
 
 ---
 
-**Project Status**: 🚧 In Development  
+**Project Status**:  In Development  
 **Last Updated**: October 2025  
 **Version**: 1.0.0-beta
 
